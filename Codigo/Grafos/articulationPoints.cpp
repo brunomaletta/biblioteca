@@ -9,22 +9,16 @@
 
 int n;
 vector<vector<int>> g;
-stack<int> s;
 vector<int> id, art;
 
 int dfs_art(int i, int& t, int p = -1) {
 	int lo = id[i] = t++;
-	s.push(i);
 	for (int j : g[i]) if (j != p) {
 		if (id[j] == -1) {
 			int val = dfs_art(j, t, i);
 			lo = min(lo, val);
 
-			if (val >= id[i]) {
-				art[i]++;
-				while (s.top() != j) s.pop();
-				s.pop();
-			}
+			if (val >= id[i]) art[i]++;
 			// if (val > id[i]) aresta i-j eh ponte
 		}
 		else lo = min(lo, id[j]);
