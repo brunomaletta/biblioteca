@@ -1,7 +1,6 @@
 // Area da Uniao de Retangulos
 //
 // O(n log(n))
-// 5d8d2f
 
 namespace seg {
 	pair<int, ll> seg[4*MAX];
