@@ -42,7 +42,6 @@ struct dsu {
 int n;
 vector<pair<int, int>> ar;
 
-// 9d242b
 vector<int> MO(vector<pair<int, int>> &q) {
 	int SQ = sqrt(q.size()) + 1;
 	int m = q.size();

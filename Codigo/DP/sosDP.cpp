@@ -1,4 +1,4 @@
-// SOS DP [nohash]
+// SOS DP
 //
 // O(n 2^n)
 

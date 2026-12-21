@@ -4,7 +4,6 @@
 // do grafo
 //
 // O(m log(m) + m a(m))
-// 864875
 
 vector<tuple<int, int, int>> edg; // {peso,[x,y]}
 
